@@ -2,6 +2,16 @@ Project7
 
 Notes App (Node + Express)
 
+# Full Stack Notes App (Node + Express)
+
+A full-stack note-taking application with full CRUD functionality, persistent storage, and deployment on Render.
+
+## 🚀 Live Demo
+Render Deployment: https://your-render-url.onrender.com
+
+## 📁 GitHub Repository
+https://github.com/YOUR_USERNAME/project7-notes-app
+
 A full-stack note-taking application that allows users to create, read, update, and delete notes.
 Built with Node.js, Express, HTML, CSS, and JavaScript.
 
